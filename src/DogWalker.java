@@ -24,7 +24,7 @@ public class DogWalker
      */
     public int walkDogs(int hour)
     {
-
+        return 0;
     }
 
     /**
@@ -35,6 +35,6 @@ public class DogWalker
      */
     public int dogWalkShift(int startHour, int endHour)
     {
-
+        return 0;
     }
 }
