@@ -13,7 +13,8 @@ public class DogWalker
      */
     public DogWalker(int max, DogWalkCompany comp)
     {
-
+        maxDogs = max;
+        company = comp;
     }
 
     /**
@@ -24,7 +25,17 @@ public class DogWalker
      */
     public int walkDogs(int hour)
     {
-        return 0;
+        int dogs = company.numAvailableDogs(hour);
+        if (dogs < maxDogs)
+        {
+            company.updateDogs(hour, dogs);
+            return dogs;
+        }
+        else
+        {
+            company.updateDogs(hour, maxDogs);
+            return maxDogs;
+        }
     }
 
     /**

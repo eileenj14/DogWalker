@@ -37,7 +37,7 @@ public class DogWalkCompany
      */
     public int numAvailableDogs(int hour)
     {
-        return 0;
+        return schedule[hour];
     }
 
     /**
@@ -48,6 +48,6 @@ public class DogWalkCompany
      */
     public void updateDogs(int hour, int numberDogsWalked)
     {
-
+        schedule[hour] -= numberDogsWalked;
     }
 }
